@@ -1,6 +1,6 @@
-🏠 Home
+🏠 [Home](Home)
 
-👤 Developers
+👤 [Developers](Developers)
 
 ***
 📜 License
